@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Kreon:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-kreon: 'Kreon', serif;
+    --font-serif: 'Merriweather', serif;
+    --font-sans: 'Inter', sans-serif;
+
+    --color-brown-50: #fdf8f6;
+    --color-brown-100: #f2e8e5;
+    --color-brown-200: #eaddd7;
+    --color-brown-300: #e0cec7;
+    --color-brown-400: #d2bab0;
+    --color-brown-500: #945A17;
+    /* Custom Mid Brown */
+    --color-brown-600: #8d6e63;
+    --color-brown-700: #5d4037;
+    --color-brown-800: #5C3908;
+    /* Custom Dark Brown - REQUIRED */
+    --color-brown-900: #583708;
+    /* Custom Darkest Brown */
+    --color-brown-950: #1a0b04;
+
+    --color-beige-50: #fbf7f4;
+    --color-beige-100: #f7efe9;
+    --color-beige-200: #efe6dd;
+    --color-beige-500: #B99060;
+    /* Custom Light Brown/Beige - REQUIRED */
+
+    --color-dark-bg: #2F1507;
+}
